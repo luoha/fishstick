@@ -1,5 +1,10 @@
 {
   "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {
+    "ghcr.io/devcontainers/features/sshd:1": {
+      "version": "latest"
+    }
+  }  gh codespace rebuild -c <CODESPACE-NAME>
   "hostRequirements": {
     "cpus": 4
   },
@@ -22,5 +27,6 @@
       "onAutoForward": "openPreview"
     }
   },
-  "forwardPorts": [3000]
+  "forwardPorts": [3000,3001,4000,2293,80,8443,5900,5901],
+  
 }
